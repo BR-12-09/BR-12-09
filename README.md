@@ -56,8 +56,8 @@ I’m available for full-time roles in data and AI, including consulting. I’m 
 Does blockchain activity help predict whether Bitcoin’s price will rise in the next hour? I compared Spark ML models using over 68,000 hourly observations in PySpark. Adding basic blockchain metrics left test accuracy unchanged at 51.2%. With additional price and blockchain features, it reached 52.6%.
 
 - **Tech**: Python, PySpark, Spark ML
-- [Project files](https://github.com/BR-12-09/BDA_labs_proj/tree/main/Projet)
-- [Technical report in French](https://github.com/BR-12-09/BDA_labs_proj/blob/main/Projet/BDA_Project_Report.md)
+- [Project files](https://github.com/BR-12-09/bitcoin-price-direction)
+- [Technical report in French](https://github.com/BR-12-09/bitcoin-price-direction/blob/main/BDA_Project_Report.md)
 
 ---
 
@@ -65,7 +65,7 @@ Does blockchain activity help predict whether Bitcoin’s price will rise in the
 I built a search tool for fans who remember only part of a rider’s name. Scrapy collects rider and team data, MongoDB stores it, and Elasticsearch suggests matches as users type in the Flask web app.
 
 - **Tech**: Python, Scrapy, MongoDB, Elasticsearch, Flask, Docker
-- [Repository](https://github.com/BR-12-09/ProjMotoGP)
+- [Repository](https://github.com/BR-12-09/motogp-data-explorer)
 
 ---
 
@@ -73,7 +73,7 @@ I built a search tool for fans who remember only part of a rider’s name. Scrap
 Students can search for tutors, book a time slot and review a lesson. The project includes a FastAPI backend, PostgreSQL, a web interface, automated tests and a Docker Compose setup.
 
 - **Tech**: Python, FastAPI, PostgreSQL, Docker Compose
-- [Repository](https://github.com/BR-12-09/SuperProf)
+- [Repository](https://github.com/BR-12-09/tutoring-platform)
 
 ---
 

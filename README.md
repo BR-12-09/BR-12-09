@@ -24,28 +24,28 @@ I’m an ESIEE Paris engineering graduate specialising in data science and AI. I
 <div align="center">
 
 **Programming & data analysis**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-174668?style=flat-square)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Python](assets/badges/python.svg)
+![SQL](assets/badges/sql.svg)
+![C#](assets/badges/csharp.svg)
+![pandas](assets/badges/pandas.svg)
+![NumPy](assets/badges/numpy.svg)
 
 ---
 
 **Machine learning & generative AI**  
-![scikit-learn](https://img.shields.io/badge/scikit--learn-A44A04?style=flat-square&logo=scikitlearn&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-513D87?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-16635F?style=flat-square)
-![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-0067A3?style=flat-square)
+![scikit-learn](assets/badges/scikit-learn.svg)
+![LLMs](assets/badges/llms.svg)
+![RAG](assets/badges/rag.svg)
+![Azure OpenAI](assets/badges/azure-openai.svg)
 
 ---
 
 **Data engineering & development**  
-![PySpark](https://img.shields.io/badge/PySpark-B93B19?style=flat-square&logo=apachespark&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-B0222D?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-00786D?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1769AD?style=flat-square&logo=docker&logoColor=white)
+![PySpark](assets/badges/pyspark.svg)
+![SQL Server](assets/badges/sql-server.svg)
+![PostgreSQL](assets/badges/postgresql.svg)
+![FastAPI](assets/badges/fastapi.svg)
+![Docker](assets/badges/docker.svg)
 
 </div>
 
@@ -83,7 +83,3 @@ Students can search for tutors, book a time slot and review a lesson. The projec
 
 - **Tech**: Python, FastAPI, PostgreSQL, Docker Compose
 - [Repository](https://github.com/BR-12-09/tutoring-platform)
-
----
-
-## 💡 Personal Projects

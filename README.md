@@ -7,8 +7,9 @@ I’m an ESIEE Paris engineering graduate specialising in data science and AI. I
 
 ## 🤝 Let’s connect
 
-- ✉️ Email: b.ribeyrol@free.fr
-- 💼 LinkedIn: https://www.linkedin.com/in/baptiste-ribeyrol/
+- 🌐 Portfolio: [br-12-09.github.io](https://br-12-09.github.io/?lang=en)
+- 💼 LinkedIn: [linkedin.com/in/baptiste-ribeyrol](https://www.linkedin.com/in/baptiste-ribeyrol/)
+- ✉️ Email: [b.ribeyrol@free.fr](mailto:b.ribeyrol@free.fr)
 
 ---
 

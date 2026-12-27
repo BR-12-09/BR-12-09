@@ -1,7 +1,7 @@
 # 👋 Baptiste Ribeyrol
 
 🎓 **Data Science & AI Engineer · ESIEE Paris graduate · Paris Region, France**  
-I’m available for full-time roles in data and AI, including consulting. I’m open to relocation and remote work.
+I’m an ESIEE Paris engineering graduate specialising in data science and AI. I’m based near Paris and looking for a full-time role in applied AI, data science or data engineering. I’m open to consulting and relocation.
 
 ---
 
@@ -53,7 +53,7 @@ I’m available for full-time roles in data and AI, including consulting. I’m 
 ## 🚀 Academic Projects
 
 ### 📈 Bitcoin price direction prediction
-Does blockchain activity help predict whether Bitcoin’s price will rise in the next hour? I compared Spark ML models using over 68,000 hourly observations in PySpark. Adding basic blockchain metrics left test accuracy unchanged at 51.2%. With additional price and blockchain features, it reached 52.6%.
+The price and transaction files had no dates in common. With market data alone, my PySpark model reached 53.40% accuracy against a 51.25% baseline.
 
 - **Tech**: Python, PySpark, Spark ML
 - [Project files](https://github.com/BR-12-09/bitcoin-price-direction)
@@ -66,6 +66,14 @@ I built a search tool for fans who remember only part of a rider’s name. Scrap
 
 - **Tech**: Python, Scrapy, MongoDB, Elasticsearch, Flask, Docker
 - [Repository](https://github.com/BR-12-09/motogp-data-explorer)
+
+---
+
+### 💡 Electricity generation in France
+Vladislav Senechal and I mapped 13 years of Enedis data across 94 departments using Dash, Plotly and Folium.
+
+- **Tech**: Python, Dash, Folium, Plotly
+- [Repository](https://github.com/BR-12-09/france-electricity-dashboard)
 
 ---
 
